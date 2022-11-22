@@ -5,18 +5,18 @@
 * Remove a User
 * Login/Log Out
 
-## Shopping Cart
-* Add items to shopping cart
-* Remove items from shopping cart
-* View items in shopping cart
-* Update item quantity in shopping cart
-
 ## Reviews
 * Get all reviews for a specific banana
 * Get details for a specific review
 * Create a review for a product
 * Edit review for a product if author
 * Delete review for product if author
+
+## Shopping Cart
+* Add items to shopping cart
+* Remove items from shopping cart
+* View items in shopping cart
+* Update item quantity in shopping cart
 
 ## Likes on reviews
 * Like a review and have it reflect that anywhere at all times
