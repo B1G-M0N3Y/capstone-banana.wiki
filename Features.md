@@ -19,8 +19,9 @@
 * Update item quantity in shopping cart
 
 ## Likes on reviews
-* Like a review and have it reflect that anywhere at all times
-* Not like a review and have it reflect that anywhere at all times
+* See active like review status everywhere relevant 
+* Like a review
+* Remove like a review
 
 ## Product Pages 
 * Get details of a specific product 
