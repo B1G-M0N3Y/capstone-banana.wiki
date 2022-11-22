@@ -31,5 +31,9 @@
 # BONUS FEATURES
 
 ## AWS upload on review images
+* Upload photos to review using aws
+* Remove photos from review if author
 
 ## Search bar for different products
+* Search across all different products listed on the site
+* Apply sort filters (Price, potassium, etc.)
