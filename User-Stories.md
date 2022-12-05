@@ -31,7 +31,7 @@ As a logged-in user, I want to leave a review on any and all Bananas.
 * When I'm on a product page:
   * I can fill out a review form which on submission, will post it to the product page for other viewers to see
   * I can edit and delete reviews that I've previously written
-As a logged-in or non-logged in user, I want to to be able to read all the revies on any and all bananas
+As a logged-in user, I want to be able to read all the reviews on any and all bananas
 * When I'm on a product page: 
   * I can view all reviews of a banana
   * I can see the average star rating of a banana
